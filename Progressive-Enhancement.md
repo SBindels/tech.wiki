@@ -1,3 +1,21 @@
 # Progressive Enhancement
+
 ## Wat is progressive enhancement precies
+
 [MDN web docs - progressive enhancement](https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement)
+
+Progressive Enhancement. (2019, 8 april). Geraadpleegd op 18 maart 2020, van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
+
+### Hoe gebruik je Progressive Enhancement (PE)?
+
+Binnen het artikel van Smashing magazine wordt gesproken over drie lagen:
+
+De eerste laag is eenvoudige semantische HTML code.
+Web accessibility door de basis van tekst en spraak.
+
+In de tweede laag wordt styling met CSS toegevoegd.
+
+In de derde laag voegen we Javascript toe.
+
+bron:
+Dwyer, S. (2009, 22 april). Progressive Enhancement: What It Is, And How To Use It? Geraadpleegd op 18 maart 2020, van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/

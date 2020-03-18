@@ -1,5 +1,8 @@
 # Code standards
 
+Binnen dit onderzoek is er gekeken naar de schillende code standaarden van Airbnb, Google en Eslint.
+Dit onderzoek is samen gedaan met Jenny Nijhof en Sam Slotenmaker.
+
 ## AirBnb
 
 - Gebruik const voor alle referenties ipv var.
