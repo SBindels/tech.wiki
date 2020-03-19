@@ -23,14 +23,12 @@ Wanneer ik nog een date zoek wil ik mezelf registreren zodat ik binnen de app de
 
 # User Requirements
 
-Formulier invullen
+Als gebruiker moet mijn gegevens kunnnen invullen doormiddel.
 
-## Must haves
+Als gebruiker wil ik een gebruikersnaam invullen.
 
-## Should haves
+Als gebruiker wil ik een sterk wachtwoord maken.
 
-## Could haves
+Ik wil kunnen inloggen met een gebruikersnaam of emailadress + wachtwoord.
 
-## Won't haves
-
-# Technische Requirements
+Als ik mijn wachtwoord vergeten ben wil ik deze kunnen resetten.
