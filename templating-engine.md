@@ -6,7 +6,9 @@ Voordat je EJS kan gebruiken als templating engine moet je deze eerst installere
 
 Dit doe je door dit commando in je terminal uit te voeren:
 
-npm install ejs
+'npm install ejs'
+
+![EJS tags](images/ejs-tags.png)
 
 ## Handlebars
 
@@ -14,7 +16,7 @@ npm install ejs
 
 Voor PUG is het installeren preces het zelfde als voor ESJ
 
-npm install pug
+'npm install pug'
 
 Ik vind zelf PUG erg verwarrend omdat je niet de normale HTML syntax hanteerd. Bijvoorbeeld als je een unordered list maakt in PUG
 
@@ -31,7 +33,7 @@ En in symantisch correcte HTML:
   <li>Item C</li>
 </ul>
 
-![alt text](C:\Users\sjoer\github\tech.wiki\images\pug.jpg"Logo Title Text 1")
+![PUG tags](images/pug.png)
 
 Ik kan begrijpen waarom mensen pug heel handig en snel vinden alleen doe ik het voor nu liever op de symantisch correcte manier zoals hierboven.
 
