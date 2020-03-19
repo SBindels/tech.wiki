@@ -31,6 +31,8 @@ En in symantisch correcte HTML:
   <li>Item C</li>
 </ul>
 
+!(images/pug.jpg)
+
 Ik kan begrijpen waarom mensen pug heel handig en snel vinden alleen doe ik het voor nu liever op de symantisch correcte manier zoals hierboven.
 
 Voor mijn project ga ik esj gebruiken omdat deze het meeste lijkt op html die ik altijd al schrijf.
