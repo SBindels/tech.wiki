@@ -1,4 +1,4 @@
-# Templating engines die ik kan gebruiken voor project tech
+# Templating engines voor project tech
 
 ## EJS
 
@@ -10,6 +10,10 @@ Dit doe je door dit commando in je terminal uit te voeren:
 
 ![EJS tags](images/ejs-tags.png)
 
+Met EJS kan je tussen de `<% %>` tags javascript schrijven zoals hieronder weergeven:
+
+![EJS tags](images/ejs.png)
+
 ## Handlebars
 
 Het installeren van handlebars kan op 2 manieren;
@@ -20,7 +24,7 @@ Zelf snapte ik niet veel van handlebars wanneer ik naar de language guide keek. 
 
 ## PUG
 
-Voor PUG is het installeren preces het zelfde als voor ESJ
+Voor PUG is het installeren preces het zelfde als voor EJS
 
 `npm install pug`
 
