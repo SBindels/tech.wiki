@@ -4,6 +4,8 @@
 
 Progressive enchancement is een design philosophy dat is gericht op het voorzien van essentiele content en functionaliteiten naar zo veel mogelijk gebruikers. Maar tegelijkertijd ook het voorzien van de best mogelijk ervaring voor gebruikers met moderne browsers. Geraadpleegd van https://developer.mozilla.org/en-US/docs/Glossary/Progressive_Enhancement
 
+![EJS tags](PE.png)
+
 ## Hoe gebruik je Progressive Enhancement (PE)?
 
 Binnen het artikel van Smashing magazine wordt gesproken over drie lagen:
