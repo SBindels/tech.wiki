@@ -8,7 +8,7 @@ Dit doe je door dit commando in je terminal uit te voeren:
 
 npm install ejs
 
-Wanneer je ejs
+## Handlebars
 
 ## PUG
 
@@ -31,7 +31,7 @@ En in symantisch correcte HTML:
   <li>Item C</li>
 </ul>
 
-!(./images/pug.jpg)
+![alt text](C:\Users\sjoer\github\tech.wiki\images\pug.jpg"Logo Title Text 1")
 
 Ik kan begrijpen waarom mensen pug heel handig en snel vinden alleen doe ik het voor nu liever op de symantisch correcte manier zoals hierboven.
 
