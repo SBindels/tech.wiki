@@ -12,6 +12,10 @@ Dit doe je door dit commando in je terminal uit te voeren:
 
 ## Handlebars
 
+Het installeren van handlebars kan op 2 manieren;
+
+![EJS tags](images/handlebars-install.png)
+
 ## PUG
 
 Voor PUG is het installeren preces het zelfde als voor ESJ
@@ -19,19 +23,6 @@ Voor PUG is het installeren preces het zelfde als voor ESJ
 'npm install pug'
 
 Ik vind zelf PUG erg verwarrend omdat je niet de normale HTML syntax hanteerd. Bijvoorbeeld als je een unordered list maakt in PUG
-
-ul
-li Item A
-li Item B
-li Item C
-
-En in symantisch correcte HTML:
-
-<ul>
-  <li>Item A</li>
-  <li>Item B</li>
-  <li>Item C</li>
-</ul>
 
 ![PUG tags](images/pug.png)
 
