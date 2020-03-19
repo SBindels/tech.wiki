@@ -6,7 +6,7 @@ Voordat je EJS kan gebruiken als templating engine moet je deze eerst installere
 
 Dit doe je door dit commando in je terminal uit te voeren:
 
-'npm install ejs'
+`npm install ejs`
 
 ![EJS tags](images/ejs-tags.png)
 
@@ -16,11 +16,13 @@ Het installeren van handlebars kan op 2 manieren;
 
 ![EJS tags](images/handlebars-install.png)
 
+Zelf snapte ik niet veel van handlebars wanneer ik naar de language guide keek. Daardoor ben ik al snel verder gegaan naar andere template engines.
+
 ## PUG
 
 Voor PUG is het installeren preces het zelfde als voor ESJ
 
-'npm install pug'
+`npm install pug`
 
 Ik vind zelf PUG erg verwarrend omdat je niet de normale HTML syntax hanteerd. Bijvoorbeeld als je een unordered list maakt in PUG
 
@@ -28,4 +30,4 @@ Ik vind zelf PUG erg verwarrend omdat je niet de normale HTML syntax hanteerd. B
 
 Ik kan begrijpen waarom mensen pug heel handig en snel vinden alleen doe ik het voor nu liever op de symantisch correcte manier zoals hierboven.
 
-Voor mijn project ga ik esj gebruiken omdat deze het meeste lijkt op html die ik altijd al schrijf.
+Voor mijn project ga ik ejs gebruiken omdat deze het meeste lijkt op html die ik altijd al schrijf.
