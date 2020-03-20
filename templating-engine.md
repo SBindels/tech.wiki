@@ -16,9 +16,9 @@ Met EJS kan je tussen de `<% %>` tags javascript schrijven zoals hieronder weerg
 
 ## Handlebars
 
-Het installeren van handlebars kan op 2 manieren;
+Het installeren van handlebars kan op 2 manieren:
 
-![EJS tags](images/handlebars-install.png)
+![Handlebars-install](images/handlebars-install.png)
 
 Zelf snapte ik niet veel van handlebars wanneer ik naar de language guide keek. Daardoor ben ik al snel verder gegaan naar andere template engines.
 
@@ -35,3 +35,10 @@ Ik vind zelf PUG erg verwarrend omdat je niet de normale HTML syntax hanteerd. B
 Ik kan begrijpen waarom mensen pug heel handig en snel vinden alleen doe ik het voor nu liever op de symantisch correcte manier zoals hierboven.
 
 Voor mijn project ga ik ejs gebruiken omdat deze het meeste lijkt op html die ik altijd al schrijf.
+
+bronnen:
+Getting Started – Pug. (z.d.). Geraadpleegd op 20 maart 2020, van https://pugjs.org/api/getting-started.html
+
+EJS (z.d). Geraadpleegd op 20 maart 2020, van https://ejs.co/#install
+
+Handlebars. (z.d.). Geraadpleegd op 20 maart 2020, van https://handlebarsjs.com/
