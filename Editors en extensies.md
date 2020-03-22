@@ -1,7 +1,5 @@
 # Editors
 
-![EJS tags](images/atom.svg)
-
 - Atom
   Github binnen Atom werkte niet voor mij, ik weet nog steeds niet waarom.
   Kreeg telkens een error wanneer ik probeerde iets te commiten naar Github. Daarna overgestapt naar Visual Studio Code.
@@ -13,7 +11,7 @@
 
 ## Extensies
 
-Mijn gebruikte extensies binnen Visual Studio Code:
+Mijn extensies binnen Visual Studio Code:
 
 - Auto Rename Tag
 - ESLint
