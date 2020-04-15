@@ -6,7 +6,9 @@ Het installeren van handlebars kan op 2 manieren:
 
 ![Handlebars-install](images/handlebars-install.png)
 
-Zelf snapte ik niet veel van handlebars wanneer ik naar de language guide keek. Daardoor ben ik al snel verder gegaan naar andere template engines.
+Binnen Handlebars gebruik je de `{{}}` tags om javascript te schrijven.
+
+De language guide was onduidelijk en niet makkelijk te volgen. Daarom vond ik dit niet een beginner templating engine. Daardoor ben ik al snel verder gegaan naar andere template engines.
 
 ## PUG
 
