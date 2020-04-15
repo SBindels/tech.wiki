@@ -1,11 +1,11 @@
 # Github / GIT
 
-## aanmaken van een repository
+## Maak van een bestaande map een git repository met:
 
-maak van een bestaande map een git repository met:
 `git init`
 
-voor het clonen van je repository gebruik je
+## Voor het clonen van je repository gebruik je
+
 `git clone [url]`
 
 ## aanmaken van een nieuwe branch:
@@ -14,11 +14,15 @@ voor het clonen van je repository gebruik je
 
 `git checkout [branch-name]`
 
+## Checken van veranderingen in de repo
+
 `git fetch`
 
-`git merge`
+## Commit pushen naar repo
 
-Commit pushen: `git push`
+`git push`
+
+## Checken naar veranderingen en pullen naar je eigen repo
 
 `git pull`
 

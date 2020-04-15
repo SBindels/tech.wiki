@@ -9,6 +9,8 @@
   Github instellen binnen VS code nog heel makkelijk en kan daardoor al mijn files committen naar mijn repo.
   Binnen Vscode heb je ook een terminal die ontzettend handig is.
 
+  
+
 ## Extensies
 
 Mijn extensies binnen Visual Studio Code:
