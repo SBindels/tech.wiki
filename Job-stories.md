@@ -20,3 +20,6 @@ Wanneer ik iemand zie die dezelfde interesses heeft als ik wil ik deze persoon "
 ## 2 Registreren (GEKOZEN USER STORY)
 
 Wanneer ik nog een date zoek wil ik mezelf registreren zodat ik binnen de app de juiste persoon kan vinden voor mij.
+
+Bron:
+Louter, H. (2017, 30 november). Job stories als basis voor een klantgerichte website. Geraadpleegd op 15 april 2020, van https://dekrachtvancontent.nl/contentstrategie/job-stories-klantgerichte-website/
