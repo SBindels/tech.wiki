@@ -2,13 +2,13 @@
 
 ## Schetsen voor matching jobstory
 
-![registreren](images/IMG_8911.png)
+![registreren](images/matchen.png)
 
-![registreren](images/IMG_8912.png)
+![registreren](images/matchen2.png)
 
 ## Schetsen voor registreren en inloggen
 
-![registreren](images/IMG_8910.png)
+![registreren](images/schetseninloggen.png)
 
 ### Wireframe registreren en inloggen
 
