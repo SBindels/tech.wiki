@@ -12,7 +12,7 @@
 
 ### Wireframe registreren en inloggen
 
-![registreren](images/wireframe.png)
+![registreren](images/IMG_8913.HEIC)
 
 # Dating app uiteindelijke ontwerp
 
