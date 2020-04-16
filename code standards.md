@@ -37,3 +37,11 @@ Dit onderzoek is samen gedaan met Jenny Nijhof en Sam Slotenmaker.
 - Constants worden in hoofdletters getypt
 - Strict mode moet gebruikt worden in alle modules
 - Gebruik haakjes om een comparison
+
+## Bronnen:
+
+https://github.com/airbnb/javascript
+
+https://google.github.io/styleguide/jsguide.html
+
+https://standardjs.com/
