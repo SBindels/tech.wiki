@@ -38,6 +38,8 @@ Dit onderzoek is samen gedaan met Jenny Nijhof en Sam Slotenmaker.
 - Strict mode moet gebruikt worden in alle modules
 - Gebruik haakjes om een comparison
 
+Voor mijn feature werk ik volgens de Airbnb code standard, deze standaard is ook de meest gebruikte op internet. En wat ik nu schrijf is al grotendeels volgens deze standaard.
+
 ## Bronnen:
 
 https://github.com/airbnb/javascript
@@ -45,3 +47,5 @@ https://github.com/airbnb/javascript
 https://google.github.io/styleguide/jsguide.html
 
 https://standardjs.com/
+
+https://codeburst.io/5-javascript-style-guides-including-airbnb-github-google-88cbc6b2b7aa
