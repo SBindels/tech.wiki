@@ -46,8 +46,6 @@ Happn
 
 # Inzichten binnen Dating applicaties
 
-![inzichten](images/inzichten1.png)
-
 ![inzichten](images/inzichten2.png)
 
 # Styleguide
