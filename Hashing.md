@@ -18,10 +18,10 @@ Zoals in de afbeelding hierboven te zien is, wanneer je gebruik maakt van een sa
 
 bronnen:
 
-https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
+Hoeve, A. (2017, 24 maart). Hoe werkt encryptie en hashing? Geraadpleegd op 16 april 2020, van https://www.byte.nl/kennisbank/onderhoud/gegevens-beveiligen-met-encryptie-en-hashing
 
 Adding Salt to Hashing: A Better Way to Store Passwords. (2018, 3 mei). Geraadpleegd op 15 april 2020, van https://auth0.com/blog/adding-salt-to-hashing-a-better-way-to-store-passwords/
 
 https://www.npmjs.com/package/bcrypt
 
-https://www.youtube.com/watch?v=6FOq4cUdH8k&t=3923s
+Traversy Media. (2018). Node.js With Passport Authentication | Full Project [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=6FOq4cUdH8k&t=3923s
